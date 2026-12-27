@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:54:01Z",
-  "total_skills": 11,
+  "generated_at": "2026-12-27T05:56:19Z",
+  "total_skills": 26,
   "categories": [
     {
       "slug": "education-teaching",
@@ -16,7 +16,7 @@
       "name_en": "AI, Agents & Prompts",
       "emoji": "🤖",
       "description": "大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。",
-      "count": 0
+      "count": 6
     },
     {
       "slug": "media-design",
@@ -39,8 +39,8 @@
       "name": "程式開發與工程工具",
       "name_en": "Engineering, DevOps & Cloud",
       "emoji": "🛠️",
-      "description": "後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。",
-      "count": 1
+      "description": "後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、TDD、Code Review、逆向工程、資安稽核與除錯。",
+      "count": 10
     },
     {
       "slug": "data-research",
@@ -334,6 +334,171 @@
       }
     },
     {
+      "name": "brainstorming",
+      "slug": "brainstorming",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "license": "",
+      "path": "skills/ai-agents/brainstorming",
+      "skill_md": "skills/ai-agents/brainstorming/SKILL.md",
+      "file_count": 8,
+      "matched_keywords": [
+        "superpowers"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming",
+        "subpath": "skills/brainstorming",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "diagnosing-superpowers",
+      "slug": "diagnosing-superpowers",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+      "license": "",
+      "path": "skills/ai-agents/diagnosing-superpowers",
+      "skill_md": "skills/ai-agents/diagnosing-superpowers/SKILL.md",
+      "file_count": 20,
+      "matched_keywords": [
+        "prompt",
+        "prompts",
+        "subagent",
+        "superpowers"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/diagnosing-superpowers",
+        "subpath": "skills/diagnosing-superpowers",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "slug": "dispatching-parallel-agents",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "license": "",
+      "path": "skills/ai-agents/dispatching-parallel-agents",
+      "skill_md": "skills/ai-agents/dispatching-parallel-agents/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "agent",
+        "agents",
+        "parallel agents"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/dispatching-parallel-agents",
+        "subpath": "skills/dispatching-parallel-agents",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "subagent-driven-development",
+      "slug": "subagent-driven-development",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "license": "",
+      "path": "skills/ai-agents/subagent-driven-development",
+      "skill_md": "skills/ai-agents/subagent-driven-development/SKILL.md",
+      "file_count": 16,
+      "matched_keywords": [
+        "prompts",
+        "agents",
+        "subagent",
+        "subagents"
+      ],
+      "secondary_categories": [
+        "dev-engineering"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/subagent-driven-development",
+        "subpath": "skills/subagent-driven-development",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "using-superpowers",
+      "slug": "using-superpowers",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "license": "",
+      "path": "skills/ai-agents/using-superpowers",
+      "skill_md": "skills/ai-agents/using-superpowers/SKILL.md",
+      "file_count": 8,
+      "matched_keywords": [
+        "subagent",
+        "superpowers",
+        "skills"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/using-superpowers",
+        "subpath": "skills/using-superpowers",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "writing-skills",
+      "slug": "writing-skills",
+      "category": "ai-agents",
+      "category_name": "AI 與智慧代理",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "license": "",
+      "path": "skills/ai-agents/writing-skills",
+      "skill_md": "skills/ai-agents/writing-skills/SKILL.md",
+      "file_count": 10,
+      "matched_keywords": [
+        "gemini",
+        "claude",
+        "agent",
+        "agents",
+        "subagent",
+        "subagents",
+        "anthropic",
+        "writing skills"
+      ],
+      "secondary_categories": [
+        "productivity-docs"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/writing-skills",
+        "subpath": "skills/writing-skills",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
       "name": "motion-design",
       "slug": "motion-design",
       "category": "media-design",
@@ -399,6 +564,120 @@
       }
     },
     {
+      "name": "executing-plans",
+      "slug": "executing-plans",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "license": "",
+      "path": "skills/dev-engineering/executing-plans",
+      "skill_md": "skills/dev-engineering/executing-plans/SKILL.md",
+      "file_count": 3,
+      "matched_keywords": [
+        "worktree",
+        "branch",
+        "tdd",
+        "security",
+        "implementation"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/executing-plans",
+        "subpath": "skills/executing-plans",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "slug": "finishing-a-development-branch",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "license": "",
+      "path": "skills/dev-engineering/finishing-a-development-branch",
+      "skill_md": "skills/dev-engineering/finishing-a-development-branch/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "rest",
+        "git",
+        "worktree",
+        "branch",
+        "pytest",
+        "implementation",
+        "bash"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/finishing-a-development-branch",
+        "subpath": "skills/finishing-a-development-branch",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "receiving-code-review",
+      "slug": "receiving-code-review",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "license": "",
+      "path": "skills/dev-engineering/receiving-code-review",
+      "skill_md": "skills/dev-engineering/receiving-code-review/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "code review",
+        "verification",
+        "implementation"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/receiving-code-review",
+        "subpath": "skills/receiving-code-review",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "requesting-code-review",
+      "slug": "requesting-code-review",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "license": "",
+      "path": "skills/dev-engineering/requesting-code-review",
+      "skill_md": "skills/dev-engineering/requesting-code-review/SKILL.md",
+      "file_count": 2,
+      "matched_keywords": [
+        "git",
+        "branch",
+        "code review",
+        "refactoring",
+        "bash"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/requesting-code-review",
+        "subpath": "skills/requesting-code-review",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
       "name": "reverse-engineer-anything",
       "slug": "reverse-engineer-anything",
       "category": "dev-engineering",
@@ -430,6 +709,146 @@
         "subpath": ".agents/skills/reverse-engineer-anything",
         "commit": "4fc251c",
         "imported_at": "2026-12-27T05:54:01Z"
+      }
+    },
+    {
+      "name": "systematic-debugging",
+      "slug": "systematic-debugging",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "license": "",
+      "path": "skills/dev-engineering/systematic-debugging",
+      "skill_md": "skills/dev-engineering/systematic-debugging/SKILL.md",
+      "file_count": 6,
+      "matched_keywords": [
+        "api",
+        "database",
+        "git",
+        "debugging"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/systematic-debugging",
+        "subpath": "skills/systematic-debugging",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "test-driven-development",
+      "slug": "test-driven-development",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "license": "",
+      "path": "skills/dev-engineering/test-driven-development",
+      "skill_md": "skills/dev-engineering/test-driven-development/SKILL.md",
+      "file_count": 2,
+      "matched_keywords": [
+        "tdd",
+        "test-driven",
+        "bugfix",
+        "implementation",
+        "refactoring"
+      ],
+      "secondary_categories": [
+        "productivity-docs"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development",
+        "subpath": "skills/test-driven-development",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "using-git-worktrees",
+      "slug": "using-git-worktrees",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "license": "",
+      "path": "skills/dev-engineering/using-git-worktrees",
+      "skill_md": "skills/dev-engineering/using-git-worktrees/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "git",
+        "worktree",
+        "worktrees",
+        "branch",
+        "implementation",
+        "bash"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/using-git-worktrees",
+        "subpath": "skills/using-git-worktrees",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "verification-before-completion",
+      "slug": "verification-before-completion",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "license": "",
+      "path": "skills/dev-engineering/verification-before-completion",
+      "skill_md": "skills/dev-engineering/verification-before-completion/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "verification"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion",
+        "subpath": "skills/verification-before-completion",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
+      }
+    },
+    {
+      "name": "writing-plans",
+      "slug": "writing-plans",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "license": "",
+      "path": "skills/dev-engineering/writing-plans",
+      "skill_md": "skills/dev-engineering/writing-plans/SKILL.md",
+      "file_count": 1,
+      "matched_keywords": [
+        "git",
+        "worktree",
+        "worktrees",
+        "tdd",
+        "implementation"
+      ],
+      "secondary_categories": [
+        "productivity-docs"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans",
+        "subpath": "skills/writing-plans",
+        "commit": "522986d",
+        "imported_at": "2026-12-27T05:56:19Z"
       }
     }
   ]

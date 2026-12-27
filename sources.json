@@ -86,5 +86,125 @@
     "subpath": ".agents/skills/reverse-engineer-anything",
     "commit": "4fc251c",
     "imported_at": "2026-12-27T05:54:01Z"
+  },
+  "brainstorming": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming",
+    "subpath": "skills/brainstorming",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "diagnosing-superpowers": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/diagnosing-superpowers",
+    "subpath": "skills/diagnosing-superpowers",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "dispatching-parallel-agents": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/dispatching-parallel-agents",
+    "subpath": "skills/dispatching-parallel-agents",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "executing-plans": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/executing-plans",
+    "subpath": "skills/executing-plans",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "finishing-a-development-branch": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/finishing-a-development-branch",
+    "subpath": "skills/finishing-a-development-branch",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "receiving-code-review": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/receiving-code-review",
+    "subpath": "skills/receiving-code-review",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "requesting-code-review": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/requesting-code-review",
+    "subpath": "skills/requesting-code-review",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "subagent-driven-development": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/subagent-driven-development",
+    "subpath": "skills/subagent-driven-development",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "systematic-debugging": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/systematic-debugging",
+    "subpath": "skills/systematic-debugging",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "test-driven-development": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development",
+    "subpath": "skills/test-driven-development",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "using-git-worktrees": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/using-git-worktrees",
+    "subpath": "skills/using-git-worktrees",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "using-superpowers": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/using-superpowers",
+    "subpath": "skills/using-superpowers",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "verification-before-completion": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion",
+    "subpath": "skills/verification-before-completion",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "writing-plans": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans",
+    "subpath": "skills/writing-plans",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
+  },
+  "writing-skills": {
+    "source_type": "github",
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers/tree/HEAD/skills/writing-skills",
+    "subpath": "skills/writing-skills",
+    "commit": "522986d",
+    "imported_at": "2026-12-27T05:56:19Z"
   }
 }

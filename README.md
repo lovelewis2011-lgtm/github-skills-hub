@@ -2,17 +2,17 @@
 
 集中管理從 GitHub 下載的 Agent / Antigravity / Claude Code / Codex 技能（`SKILL.md`），並依據技能內容自動解析與歸類至對應領域資料夾。
 
-> **目前收錄**：`11` 個技能 ｜ **已啟用分類**：`3` / `8` ｜ **最後更新**：`2026-12-27T05:54:01Z`
+> **目前收錄**：`26` 個技能 ｜ **已啟用分類**：`4` / `8` ｜ **最後更新**：`2026-12-27T05:56:19Z`
 
 ## 目錄總覽
 
 | 分類 | 資料夾 | 技能數 | 說明 |
 | --- | --- | ---: | --- |
 | 📚 [教學與課程設計](#education-teaching) | [`skills/education-teaching/`](skills/education-teaching/) | 8 | 課堂教學、課程設計、評量規準、差異化教學、融合教育、歷史探究、讀寫素養、系統思考教育與教師專業發展。 |
-| 🤖 [AI 與智慧代理](#ai-agents) | [`skills/ai-agents/`](skills/ai-agents/) | 0 | 大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。 |
+| 🤖 [AI 與智慧代理](#ai-agents) | [`skills/ai-agents/`](skills/ai-agents/) | 6 | 大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。 |
 | 🎬 [影音動畫與視覺設計](#media-design) | [`skills/media-design/`](skills/media-design/) | 2 | 動態設計、原理解說動畫、影片剪輯、語音合成、圖像生成、簡報視覺與品牌 UI 設計。 |
 | 🌐 [網頁與前端開發](#web-frontend) | [`skills/web-frontend/`](skills/web-frontend/) | 0 | HTML/CSS/JavaScript、React/Next.js/Vue/Vite、網頁效能（CWV/LCP）、無障礙設計（a11y）與瀏覽器擴充功能。 |
-| 🛠️ [程式開發與工程工具](#dev-engineering) | [`skills/dev-engineering/`](skills/dev-engineering/) | 1 | 後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。 |
+| 🛠️ [程式開發與工程工具](#dev-engineering) | [`skills/dev-engineering/`](skills/dev-engineering/) | 10 | 後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、TDD、Code Review、逆向工程、資安稽核與除錯。 |
 | 📊 [資料分析與研究](#data-research) | [`skills/data-research/`](skills/data-research/) | 0 | 資料清理、統計分析、視覺化圖表、網路爬蟲、文獻回顧與深度研究工作流。 |
 | 🗂️ [生產力與文件自動化](#productivity-docs) | [`skills/productivity-docs/`](skills/productivity-docs/) | 0 | Google Workspace（Drive / Docs / Sheets / Gmail / Calendar）、PDF/Word/PPT 處理、筆記知識庫與日常自動化。 |
 | 📦 [其他 / 待分類](#uncategorized) | [`skills/uncategorized/`](skills/uncategorized/) | 0 | 尚未符合特定領域規則的技能，可於 categories.json 補充關鍵字或手動指定分類。 |
@@ -34,9 +34,16 @@
 | [**`systems-orchestrators-frameworks`**](skills/education-teaching/systems-orchestrators-frameworks/SKILL.md) | Systems-thinking icebergs and mental models, H3Uni Three Horizons, SEEDS regenerative inquiry, Manning competency bands/rubrics, and 5 two-phase path… | 28 | `educator`, `lesson`, `pedagogical`, `rubric`<br>來源：`antigravity-custom-skills` |
 
 <a id="ai-agents"></a>
-### 🤖 AI 與智慧代理（AI, Agents & Prompts） — `0`
+### 🤖 AI 與智慧代理（AI, Agents & Prompts） — `6`
 
-_尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
+| 技能名稱 | 簡介 | 檔案數 | 關鍵詞 / 來源 |
+| --- | --- | ---: | --- |
+| [**`brainstorming`**](skills/ai-agents/brainstorming/SKILL.md) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything n… | 8 | `superpowers`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/brainstorming) |
+| [**`diagnosing-superpowers`**](skills/ai-agents/diagnosing-superpowers/SKILL.md) | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill th… | 20 | `prompt`, `prompts`, `subagent`, `superpowers`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/diagnosing-superpowers) |
+| [**`dispatching-parallel-agents`**](skills/ai-agents/dispatching-parallel-agents/SKILL.md) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies | 1 | `agent`, `agents`, `parallel agents`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/dispatching-parallel-agents) |
+| [**`subagent-driven-development`**](skills/ai-agents/subagent-driven-development/SKILL.md) | Use when executing implementation plans with independent tasks in the current session | 16 | `prompts`, `agents`, `subagent`, `subagents`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/subagent-driven-development) |
+| [**`using-superpowers`**](skills/ai-agents/using-superpowers/SKILL.md) | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying ques… | 8 | `subagent`, `superpowers`, `skills`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/using-superpowers) |
+| [**`writing-skills`**](skills/ai-agents/writing-skills/SKILL.md) | Use when creating new skills, editing existing skills, or verifying skills work before deployment | 10 | `gemini`, `claude`, `agent`, `agents`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/writing-skills) |
 
 <a id="media-design"></a>
 ### 🎬 影音動畫與視覺設計（Media, Motion & Design） — `2`
@@ -52,11 +59,20 @@ _尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
 _尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
 
 <a id="dev-engineering"></a>
-### 🛠️ 程式開發與工程工具（Engineering, DevOps & Cloud） — `1`
+### 🛠️ 程式開發與工程工具（Engineering, DevOps & Cloud） — `10`
 
 | 技能名稱 | 簡介 | 檔案數 | 關鍵詞 / 來源 |
 | --- | --- | ---: | --- |
+| [**`executing-plans`**](skills/dev-engineering/executing-plans/SKILL.md) | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subag… | 3 | `worktree`, `branch`, `tdd`, `security`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/executing-plans) |
+| [**`finishing-a-development-branch`**](skills/dev-engineering/finishing-a-development-branch/SKILL.md) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work | 1 | `rest`, `git`, `worktree`, `branch`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/finishing-a-development-branch) |
+| [**`receiving-code-review`**](skills/dev-engineering/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires… | 1 | `code review`, `verification`, `implementation`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/receiving-code-review) |
+| [**`requesting-code-review`**](skills/dev-engineering/requesting-code-review/SKILL.md) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements | 2 | `git`, `branch`, `code review`, `refactoring`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/requesting-code-review) |
 | [**`reverse-engineer-anything`**](skills/dev-engineering/reverse-engineer-anything/SKILL.md) | Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv… | 10 | `architecture`, `linux`, `reverse engineer`, `decompile`<br>來源：[morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
+| [**`systematic-debugging`**](skills/dev-engineering/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes | 6 | `api`, `database`, `git`, `debugging`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/systematic-debugging) |
+| [**`test-driven-development`**](skills/dev-engineering/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code | 2 | `tdd`, `test-driven`, `bugfix`, `implementation`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/test-driven-development) |
+| [**`using-git-worktrees`**](skills/dev-engineering/using-git-worktrees/SKILL.md) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace e… | 1 | `git`, `worktree`, `worktrees`, `branch`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/using-git-worktrees) |
+| [**`verification-before-completion`**](skills/dev-engineering/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirmin… | 1 | `verification`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/verification-before-completion) |
+| [**`writing-plans`**](skills/dev-engineering/writing-plans/SKILL.md) | Use when you have a spec or requirements for a multi-step task, before touching code | 1 | `git`, `worktree`, `worktrees`, `tdd`<br>來源：[obra/superpowers](https://github.com/obra/superpowers/tree/HEAD/skills/writing-plans) |
 
 <a id="data-research"></a>
 ### 📊 資料分析與研究（Data, Analytics & Research） — `0`
