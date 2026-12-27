@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "default_category": "uncategorized",
+  "overrides": {},
+  "categories": [
+    {
+      "slug": "education-teaching",
+      "name": "教學與課程設計",
+      "name_en": "Education & Teaching",
+      "emoji": "📚",
+      "description": "課堂教學、課程設計、評量規準、差異化教學、融合教育、歷史探究、讀寫素養、系統思考教育與教師專業發展。",
+      "keywords": [
+        "classroom", "teaching", "teacher", "educator", "lesson", "curriculum",
+        "pedagogical", "pedagogy", "rubric", "rubrics", "assessment", "student",
+        "students", "learning design", "backwards planning", "cognitive load",
+        "retrieval", "differentiation", "montessori", "reggio emilia", "udl",
+        "universal design for learning", "dyslexia", "autism", "adhd", "safeguarding",
+        "wellbeing", "self-regulated learning", "inclusion", "socratic",
+        "literacy", "eal", "historical thinking", "primary-source", "lesson study",
+        "instructional coaching", "pd workshop", "kud charts", "systems-thinking",
+        "regenerative inquiry", "ai literacy", "intelligent tutoring", "worked examples",
+        "教學", "課程", "評量", "教案", "素養", "班級", "學生", "特教", "融合教育",
+        "差異化", "學習單", "備課", "教師", "引導", "探究"
+      ]
+    },
+    {
+      "slug": "ai-agents",
+      "name": "AI 與智慧代理",
+      "name_en": "AI, Agents & Prompts",
+      "emoji": "🤖",
+      "description": "大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。",
+      "keywords": [
+        "llm", "gemini", "claude", "openai", "gpt", "prompt", "prompts",
+        "prompt engineering", "rag", "embedding", "embeddings", "vector database",
+        "agent", "agents", "subagent", "mcp", "model context protocol",
+        "function calling", "structured output", "live api", "voice replication",
+        "deep research", "ai sdk", "genai", "google-genai", "anthropic",
+        "langchain", "langgraph", "eval", "evaluation", "fine-tuning",
+        "skill creator", "skills", "customization", "hooks",
+        "人工智慧", "提示詞", "代理", "向量", "模型", "微調", "生成式"
+      ]
+    },
+    {
+      "slug": "media-design",
+      "name": "影音動畫與視覺設計",
+      "name_en": "Media, Motion & Design",
+      "emoji": "🎬",
+      "description": "動態設計、原理解說動畫、影片剪輯、語音合成、圖像生成、簡報視覺與品牌 UI 設計。",
+      "keywords": [
+        "motion", "motion design", "motion graphics", "animation", "video",
+        "hyperframes", "remotion", "ffmpeg", "explainer", "mp4", "storyboard",
+        "typography", "easing", "spring", "keyframe", "audio", "tts", "music",
+        "speech", "image generation", "figma", "ui/ux", "ux", "branding",
+        "illustration", "svg", "canvas", "3d", "blender", "shader",
+        "動態設計", "動畫", "影片", "片頭", "轉場", "旁白", "字幕", "解說動畫",
+        "配音", "字體", "配色", "視覺", "設計", "生圖", "科普影片", "簡報"
+      ]
+    },
+    {
+      "slug": "web-frontend",
+      "name": "網頁與前端開發",
+      "name_en": "Web & Frontend",
+      "emoji": "🌐",
+      "description": "HTML/CSS/JavaScript、React/Next.js/Vue/Vite、網頁效能（CWV/LCP）、無障礙設計（a11y）與瀏覽器擴充功能。",
+      "keywords": [
+        "html", "css", "javascript", "typescript", "react", "nextjs", "next.js",
+        "vue", "svelte", "angular", "vite", "tailwind", "frontend", "web app",
+        "website", "landing page", "responsive", "a11y", "accessibility", "aria",
+        "cwv", "lcp", "inp", "cls", "chrome extension", "manifest v3",
+        "devtools", "browser", "cookie", "dom", "popover", "view transitions",
+        "webassembly", "pwa", "seo",
+        "網頁", "前端", "介面", "響應式", "無障礙", "擴充功能", "瀏覽器"
+      ]
+    },
+    {
+      "slug": "dev-engineering",
+      "name": "程式開發與工程工具",
+      "name_en": "Engineering, DevOps & Cloud",
+      "emoji": "🛠️",
+      "description": "後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。",
+      "keywords": [
+        "backend", "api", "rest", "graphql", "database", "sql", "postgresql",
+        "firestore", "firebase", "cloud run", "gcp", "aws", "docker",
+        "kubernetes", "ci/cd", "github actions", "git", "github", "cli",
+        "python", "golang", "rust", "java", "node.js", "nodejs", "testing",
+        "pytest", "jest", "playwright", "security", "security rules", "audit",
+        "auth", "authentication", "oauth", "memory leak", "debugging",
+        "refactoring", "architecture", "devops", "terraform", "linux", "bash",
+        "後端", "資料庫", "部署", "雲端", "測試", "除錯", "資安", "重構", "腳本"
+      ]
+    },
+    {
+      "slug": "data-research",
+      "name": "資料分析與研究",
+      "name_en": "Data, Analytics & Research",
+      "emoji": "📊",
+      "description": "資料清理、統計分析、視覺化圖表、網路爬蟲、文獻回顧與深度研究工作流。",
+      "keywords": [
+        "data", "analytics", "pandas", "numpy", "jupyter", "notebook",
+        "visualization", "chart", "dashboard", "statistics", "machine learning",
+        "scikit-learn", "pytorch", "bigquery", "etl", "scraping", "crawler",
+        "research", "literature review", "citation", "survey", "csv", "excel",
+        "資料分析", "數據", "圖表", "統計", "爬蟲", "研究", "儀表板", "報表"
+      ]
+    },
+    {
+      "slug": "productivity-docs",
+      "name": "生產力與文件自動化",
+      "name_en": "Productivity & Documents",
+      "emoji": "🗂️",
+      "description": "Google Workspace（Drive / Docs / Sheets / Gmail / Calendar）、PDF/Word/PPT 處理、筆記知識庫與日常自動化。",
+      "keywords": [
+        "gdrive", "google drive", "gdocs", "google docs", "gsheets",
+        "google sheets", "gslides", "gmail", "calendar", "notion", "obsidian",
+        "pdf", "docx", "pptx", "xlsx", "markdown", "documentation", "readme",
+        "email", "inbox", "workflow", "automation", "meeting", "notes",
+        "translation", "writing", "copywriting", "summarize",
+        "文件", "試算表", "信件", "筆記", "翻譯", "摘要", "自動化", "生產力", "雲端硬碟"
+      ]
+    },
+    {
+      "slug": "uncategorized",
+      "name": "其他 / 待分類",
+      "name_en": "Uncategorized",
+      "emoji": "📦",
+      "description": "尚未符合特定領域規則的技能，可於 categories.json 補充關鍵字或手動指定分類。",
+      "keywords": []
+    }
+  ]
+}

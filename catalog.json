@@ -1,0 +1,402 @@
+{
+  "generated_at": "2026-12-27T05:49:58Z",
+  "total_skills": 10,
+  "categories": [
+    {
+      "slug": "education-teaching",
+      "name": "教學與課程設計",
+      "name_en": "Education & Teaching",
+      "emoji": "📚",
+      "description": "課堂教學、課程設計、評量規準、差異化教學、融合教育、歷史探究、讀寫素養、系統思考教育與教師專業發展。",
+      "count": 8
+    },
+    {
+      "slug": "ai-agents",
+      "name": "AI 與智慧代理",
+      "name_en": "AI, Agents & Prompts",
+      "emoji": "🤖",
+      "description": "大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。",
+      "count": 0
+    },
+    {
+      "slug": "media-design",
+      "name": "影音動畫與視覺設計",
+      "name_en": "Media, Motion & Design",
+      "emoji": "🎬",
+      "description": "動態設計、原理解說動畫、影片剪輯、語音合成、圖像生成、簡報視覺與品牌 UI 設計。",
+      "count": 2
+    },
+    {
+      "slug": "web-frontend",
+      "name": "網頁與前端開發",
+      "name_en": "Web & Frontend",
+      "emoji": "🌐",
+      "description": "HTML/CSS/JavaScript、React/Next.js/Vue/Vite、網頁效能（CWV/LCP）、無障礙設計（a11y）與瀏覽器擴充功能。",
+      "count": 0
+    },
+    {
+      "slug": "dev-engineering",
+      "name": "程式開發與工程工具",
+      "name_en": "Engineering, DevOps & Cloud",
+      "emoji": "🛠️",
+      "description": "後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。",
+      "count": 0
+    },
+    {
+      "slug": "data-research",
+      "name": "資料分析與研究",
+      "name_en": "Data, Analytics & Research",
+      "emoji": "📊",
+      "description": "資料清理、統計分析、視覺化圖表、網路爬蟲、文獻回顧與深度研究工作流。",
+      "count": 0
+    },
+    {
+      "slug": "productivity-docs",
+      "name": "生產力與文件自動化",
+      "name_en": "Productivity & Documents",
+      "emoji": "🗂️",
+      "description": "Google Workspace（Drive / Docs / Sheets / Gmail / Calendar）、PDF/Word/PPT 處理、筆記知識庫與日常自動化。",
+      "count": 0
+    },
+    {
+      "slug": "uncategorized",
+      "name": "其他 / 待分類",
+      "name_en": "Uncategorized",
+      "emoji": "📦",
+      "description": "尚未符合特定領域規則的技能，可於 categories.json 補充關鍵字或手動指定分類。",
+      "count": 0
+    }
+  ],
+  "skills": [
+    {
+      "name": "ai-literacy-learning-design",
+      "slug": "ai-literacy-learning-design",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Classroom AI assignment boundaries, hallucination and source audits, AI literacy lessons, adaptive hint sequences, digital worked examples, automated feedback design, and intelligent tutoring (21 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/ai-literacy-learning-design",
+      "skill_md": "skills/education-teaching/ai-literacy-learning-design/SKILL.md",
+      "file_count": 22,
+      "matched_keywords": [
+        "classroom",
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "student",
+        "learning design",
+        "udl"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "ai-literacy-learning-design",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "classroom-teaching-assessment",
+      "slug": "classroom-teaching-assessment",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Classroom teaching, lesson/unit design, backwards planning, rubrics, validity, explicit instruction, cognitive load, spacing, retrieval, differentiation, and debunking VAK/learning-styles or Dale's Pyramid requests (26 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/classroom-teaching-assessment",
+      "skill_md": "skills/education-teaching/classroom-teaching-assessment/SKILL.md",
+      "file_count": 30,
+      "matched_keywords": [
+        "classroom",
+        "teaching",
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "rubrics",
+        "assessment"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "classroom-teaching-assessment",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "global-nature-montessori",
+      "slug": "global-nature-montessori",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Variation theory, CPA mathematics, culturally responsive and phenomenon-based units, outdoor ecological and place-based inquiry, biophilic spaces, Reggio Emilia, and Montessori environments (19 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/global-nature-montessori",
+      "skill_md": "skills/education-teaching/global-nature-montessori/SKILL.md",
+      "file_count": 20,
+      "matched_keywords": [
+        "educator",
+        "lesson",
+        "pedagogical",
+        "pedagogy",
+        "rubric",
+        "student",
+        "montessori",
+        "reggio emilia"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "global-nature-montessori",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "historical-thinking-sources",
+      "slug": "historical-thinking-sources",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Historical thinking inquiry, central historical questions, primary-source curation and readability adaptation, sourcing, corroboration, contextualisation, close reading, and document-based lessons (10 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/historical-thinking-sources",
+      "skill_md": "skills/education-teaching/historical-thinking-sources/SKILL.md",
+      "file_count": 11,
+      "matched_keywords": [
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "student",
+        "udl",
+        "dyslexia",
+        "autism"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "historical-thinking-sources",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "inclusion-wellbeing-srl",
+      "slug": "inclusion-wellbeing-srl",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Universal Design for Learning (UDL) barrier audits/options, belonging, motivation, restorative & trauma-informed routines, self-regulated learning, and non-clinical ADHD/dyslexia/autism/safeguarding boundaries (20 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/inclusion-wellbeing-srl",
+      "skill_md": "skills/education-teaching/inclusion-wellbeing-srl/SKILL.md",
+      "file_count": 21,
+      "matched_keywords": [
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "student",
+        "udl",
+        "universal design for learning",
+        "dyslexia"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "inclusion-wellbeing-srl",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "leadership-pd-curriculum",
+      "slug": "leadership-pd-curriculum",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Active staff PD workshops, non-judgemental lesson observation, instructional coaching, Lesson Study, statutory curriculum coverage audits, framework crosswalks, KUD charts, and explicit-only panel review (14 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/leadership-pd-curriculum",
+      "skill_md": "skills/education-teaching/leadership-pd-curriculum/SKILL.md",
+      "file_count": 18,
+      "matched_keywords": [
+        "educator",
+        "lesson",
+        "curriculum",
+        "pedagogical",
+        "rubric",
+        "student",
+        "udl",
+        "dyslexia"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "leadership-pd-curriculum",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "literacy-eal-discourse",
+      "slug": "literacy-eal-discourse",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Disciplinary reading and writing, critical thinking, media literacy, EAL/D vocabulary tiers and sentence frames, hinge questions, Socratic seminars, and dialogic classroom talk across any subject (17 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/literacy-eal-discourse",
+      "skill_md": "skills/education-teaching/literacy-eal-discourse/SKILL.md",
+      "file_count": 18,
+      "matched_keywords": [
+        "classroom",
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "student",
+        "udl",
+        "dyslexia"
+      ],
+      "secondary_categories": [
+        "ai-agents",
+        "productivity-docs"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "literacy-eal-discourse",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "systems-orchestrators-frameworks",
+      "slug": "systems-orchestrators-frameworks",
+      "category": "education-teaching",
+      "category_name": "教學與課程設計",
+      "description": "Systems-thinking icebergs and mental models, H3Uni Three Horizons, SEEDS regenerative inquiry, Manning competency bands/rubrics, and 5 two-phase pathway orchestrators (Original/Emerging frameworks, 25 skills).",
+      "license": "CC-BY-SA-4.0",
+      "path": "skills/education-teaching/systems-orchestrators-frameworks",
+      "skill_md": "skills/education-teaching/systems-orchestrators-frameworks/SKILL.md",
+      "file_count": 28,
+      "matched_keywords": [
+        "educator",
+        "lesson",
+        "pedagogical",
+        "rubric",
+        "rubrics",
+        "student",
+        "udl",
+        "dyslexia"
+      ],
+      "secondary_categories": [
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "systems-orchestrators-frameworks",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "motion-design",
+      "slug": "motion-design",
+      "category": "media-design",
+      "category_name": "影音動畫與視覺設計",
+      "description": "動態設計品味規則（HyperFrames 版）— 時間軸、緩動、彈性、節奏、字體（含繁體中文）、配色、質感與場景連貫，全部附具體數字。只要是製作、調整、重新計時或打磨動畫影片、片頭、轉場、motion graphics、HyperFrames composition，就一定要使用此技能。觸發情境包含：「做一支動畫」、「做動態影片」、「做片頭」、「motion design」、「讓這段字動起來」、「調整動畫節奏」等。",
+      "license": "",
+      "path": "skills/media-design/motion-design",
+      "skill_md": "skills/media-design/motion-design/SKILL.md",
+      "file_count": 2,
+      "matched_keywords": [
+        "motion",
+        "motion design",
+        "motion graphics",
+        "animation",
+        "video",
+        "hyperframes",
+        "remotion",
+        "explainer"
+      ],
+      "secondary_categories": [],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "motion-design",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "motion-explainer-images",
+      "slug": "motion-explainer-images",
+      "category": "media-design",
+      "category_name": "影音動畫與視覺設計",
+      "description": "圖片加強版的原理解說動畫流程（HyperFrames + 中文旁白 + 字幕 + 三色主題與字型 + 網路授權照片與 Codex 生成圖 + 自我審查），產出可直接上課投影或上傳 YouTube 的 MP4。使用者要做解說動畫，並且想加入真實照片、網路圖片或 AI 生成圖時，就一定要使用此技能。觸發情境包含：「做一個有圖片的解說動畫」、「動畫裡加上真實照片」、「用 Codex 生圖輔助動畫」、「上網找圖做科普影片」、「explainer video with photos」。",
+      "license": "",
+      "path": "skills/media-design/motion-explainer-images",
+      "skill_md": "skills/media-design/motion-explainer-images/SKILL.md",
+      "file_count": 30,
+      "matched_keywords": [
+        "motion",
+        "video",
+        "hyperframes",
+        "ffmpeg",
+        "explainer",
+        "mp4",
+        "動畫",
+        "影片"
+      ],
+      "secondary_categories": [
+        "dev-engineering",
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "local",
+        "repo": "antigravity-custom-skills",
+        "url": "",
+        "subpath": "motion-explainer-images",
+        "commit": "",
+        "imported_at": "2026-12-27T05:49:58Z"
+      }
+    }
+  ]
+}

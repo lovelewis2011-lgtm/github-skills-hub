@@ -1,0 +1,82 @@
+{
+  "ai-literacy-learning-design": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "ai-literacy-learning-design",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "classroom-teaching-assessment": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "classroom-teaching-assessment",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "global-nature-montessori": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "global-nature-montessori",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "historical-thinking-sources": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "historical-thinking-sources",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "inclusion-wellbeing-srl": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "inclusion-wellbeing-srl",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "leadership-pd-curriculum": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "leadership-pd-curriculum",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "literacy-eal-discourse": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "literacy-eal-discourse",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "motion-design": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "motion-design",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "motion-explainer-images": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "motion-explainer-images",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "systems-orchestrators-frameworks": {
+    "source_type": "local",
+    "repo": "antigravity-custom-skills",
+    "url": "",
+    "subpath": "systems-orchestrators-frameworks",
+    "commit": "",
+    "imported_at": "2026-12-27T05:49:58Z"
+  }
+}

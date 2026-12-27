@@ -1,0 +1,79 @@
+name: Auto Categorize GitHub Skills
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'inbox/**'
+      - 'skills/**'
+      - 'categories.json'
+  workflow_dispatch:
+    inputs:
+      github_url:
+        description: '要下載並自動分類的 GitHub Repo 或資料夾網址（留空則僅整理現有技能）'
+        required: false
+        default: ''
+        type: string
+      category:
+        description: '強制指定分類 slug（留空則自動分類）'
+        required: false
+        default: ''
+        type: string
+      reclassify:
+        description: '是否依最新 categories.json 重新分類所有既有技能'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  organize-skills:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download from GitHub URL (if provided)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.github_url != '' }}
+        env:
+          INPUT_URL: ${{ inputs.github_url }}
+          INPUT_CAT: ${{ inputs.category }}
+        run: |
+          if [ -n "$INPUT_CAT" ]; then
+            python3 scripts/skill_manager.py download "$INPUT_URL" --category "$INPUT_CAT" --overwrite
+          else
+            python3 scripts/skill_manager.py download "$INPUT_URL" --overwrite
+          fi
+
+      - name: Organize inbox and rebuild catalog
+        env:
+          DO_RECLASSIFY: ${{ inputs.reclassify }}
+        run: |
+          if [ "$DO_RECLASSIFY" = "true" ] || git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q '^categories\.json$'; then
+            python3 scripts/skill_manager.py organize --reclassify
+          else
+            python3 scripts/skill_manager.py organize
+          fi
+
+      - name: Commit and push categorized changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add skills/ inbox/ catalog.json sources.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(skills): auto-categorize skills and update catalog"
+          git push
