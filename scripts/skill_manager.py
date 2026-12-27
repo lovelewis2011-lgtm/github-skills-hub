@@ -429,11 +429,15 @@ def cmd_download(args: argparse.Namespace) -> int:
             return 1
 
         imported = 0
+        seen_slugs: set[str] = set()
         for sdir in skill_dirs:
             parsed = parse_skill_md(sdir / "SKILL.md")
             skill_slug = parsed["slug"]
             if sdir == clone_dir and skill_slug == "repo":
                 skill_slug = sanitize_slug(info["repo"].split("/")[-1])
+            if skill_slug in seen_slugs:
+                continue
+            seen_slugs.add(skill_slug)
 
             if args.category:
                 target_cat = args.category

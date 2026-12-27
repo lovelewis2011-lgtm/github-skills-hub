@@ -2,7 +2,7 @@
 
 集中管理從 GitHub 下載的 Agent / Antigravity / Claude Code / Codex 技能（`SKILL.md`），並依據技能內容自動解析與歸類至對應領域資料夾。
 
-> **目前收錄**：`10` 個技能 ｜ **已啟用分類**：`2` / `8` ｜ **最後更新**：`2026-12-27T05:49:58Z`
+> **目前收錄**：`11` 個技能 ｜ **已啟用分類**：`3` / `8` ｜ **最後更新**：`2026-12-27T05:54:01Z`
 
 ## 目錄總覽
 
@@ -12,7 +12,7 @@
 | 🤖 [AI 與智慧代理](#ai-agents) | [`skills/ai-agents/`](skills/ai-agents/) | 0 | 大型語言模型（Gemini / Claude / OpenAI）、Agent 開發、Prompt 工程、RAG 向量檢索、MCP 整合與技能建立。 |
 | 🎬 [影音動畫與視覺設計](#media-design) | [`skills/media-design/`](skills/media-design/) | 2 | 動態設計、原理解說動畫、影片剪輯、語音合成、圖像生成、簡報視覺與品牌 UI 設計。 |
 | 🌐 [網頁與前端開發](#web-frontend) | [`skills/web-frontend/`](skills/web-frontend/) | 0 | HTML/CSS/JavaScript、React/Next.js/Vue/Vite、網頁效能（CWV/LCP）、無障礙設計（a11y）與瀏覽器擴充功能。 |
-| 🛠️ [程式開發與工程工具](#dev-engineering) | [`skills/dev-engineering/`](skills/dev-engineering/) | 0 | 後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。 |
+| 🛠️ [程式開發與工程工具](#dev-engineering) | [`skills/dev-engineering/`](skills/dev-engineering/) | 1 | 後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。 |
 | 📊 [資料分析與研究](#data-research) | [`skills/data-research/`](skills/data-research/) | 0 | 資料清理、統計分析、視覺化圖表、網路爬蟲、文獻回顧與深度研究工作流。 |
 | 🗂️ [生產力與文件自動化](#productivity-docs) | [`skills/productivity-docs/`](skills/productivity-docs/) | 0 | Google Workspace（Drive / Docs / Sheets / Gmail / Calendar）、PDF/Word/PPT 處理、筆記知識庫與日常自動化。 |
 | 📦 [其他 / 待分類](#uncategorized) | [`skills/uncategorized/`](skills/uncategorized/) | 0 | 尚未符合特定領域規則的技能，可於 categories.json 補充關鍵字或手動指定分類。 |
@@ -52,9 +52,11 @@ _尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
 _尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
 
 <a id="dev-engineering"></a>
-### 🛠️ 程式開發與工程工具（Engineering, DevOps & Cloud） — `0`
+### 🛠️ 程式開發與工程工具（Engineering, DevOps & Cloud） — `1`
 
-_尚無技能，下載相關 GitHub 技能後將自動歸類至此。_
+| 技能名稱 | 簡介 | 檔案數 | 關鍵詞 / 來源 |
+| --- | --- | ---: | --- |
+| [**`reverse-engineer-anything`**](skills/dev-engineering/reverse-engineer-anything/SKILL.md) | Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv… | 10 | `architecture`, `linux`, `reverse engineer`, `decompile`<br>來源：[morluto/rea](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
 
 <a id="data-research"></a>
 ### 📊 資料分析與研究（Data, Analytics & Research） — `0`

@@ -86,7 +86,10 @@
         "pytest", "jest", "playwright", "security", "security rules", "audit",
         "auth", "authentication", "oauth", "memory leak", "debugging",
         "refactoring", "architecture", "devops", "terraform", "linux", "bash",
-        "後端", "資料庫", "部署", "雲端", "測試", "除錯", "資安", "重構", "腳本"
+        "reverse engineer", "reverse engineering", "decompile", "decompilation",
+        "binary", "firmware", "disassemble", "ghidra", "ida", "hopper", "jvm",
+        "wasm", "elf", "pcap", "debugger", "gdb",
+        "後端", "資料庫", "部署", "雲端", "測試", "除錯", "資安", "重構", "腳本", "逆向工程", "反編譯"
       ]
     },
     {

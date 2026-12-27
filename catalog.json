@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:49:58Z",
-  "total_skills": 10,
+  "generated_at": "2026-12-27T05:54:01Z",
+  "total_skills": 11,
   "categories": [
     {
       "slug": "education-teaching",
@@ -40,7 +40,7 @@
       "name_en": "Engineering, DevOps & Cloud",
       "emoji": "🛠️",
       "description": "後端 API、資料庫、雲端部署（Firebase / GCP / Docker）、Git/GitHub 工作流、資安稽核、除錯與自動化測試。",
-      "count": 0
+      "count": 1
     },
     {
       "slug": "data-research",
@@ -396,6 +396,40 @@
         "subpath": "motion-explainer-images",
         "commit": "",
         "imported_at": "2026-12-27T05:49:58Z"
+      }
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "slug": "reverse-engineer-anything",
+      "category": "dev-engineering",
+      "category_name": "程式開發與工程工具",
+      "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+      "license": "",
+      "path": "skills/dev-engineering/reverse-engineer-anything",
+      "skill_md": "skills/dev-engineering/reverse-engineer-anything/SKILL.md",
+      "file_count": 10,
+      "matched_keywords": [
+        "architecture",
+        "linux",
+        "reverse engineer",
+        "decompile",
+        "decompilation",
+        "binary",
+        "firmware",
+        "jvm"
+      ],
+      "secondary_categories": [
+        "web-frontend",
+        "ai-agents"
+      ],
+      "classification_reason": "keyword-auto",
+      "source": {
+        "source_type": "github",
+        "repo": "morluto/rea",
+        "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
+        "subpath": ".agents/skills/reverse-engineer-anything",
+        "commit": "4fc251c",
+        "imported_at": "2026-12-27T05:54:01Z"
       }
     }
   ]

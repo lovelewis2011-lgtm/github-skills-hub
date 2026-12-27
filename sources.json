@@ -78,5 +78,13 @@
     "subpath": "systems-orchestrators-frameworks",
     "commit": "",
     "imported_at": "2026-12-27T05:49:58Z"
+  },
+  "reverse-engineer-anything": {
+    "source_type": "github",
+    "repo": "morluto/rea",
+    "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything",
+    "subpath": ".agents/skills/reverse-engineer-anything",
+    "commit": "4fc251c",
+    "imported_at": "2026-12-27T05:54:01Z"
   }
 }
