@@ -1,0 +1,2 @@
+# 將未分類的技能資料夾（內含 SKILL.md）放入此目錄
+# 執行 `python3 scripts/skill_manager.py organize` 或推送至 GitHub 後即會自動分類並移至 skills/<category>/
